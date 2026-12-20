@@ -9,4 +9,4 @@ if (!Array.isArray(data.posts) || data.posts.length < 1 || data.posts.length > 4
 for (const p of data.posts) if (!/^https:\/\/x\.com\/[^/]+\/status\/\d+$/.test(p)) throw new Error(`bad post url ${p}`);
 mkdirSync(outDir, { recursive: true });
 copyFileSync(join(botDir, "POSTS.json"), join(outDir, "POSTS.json"));
-console.log(`boost-x 20261219: ${data.posts.length} quote-posts handed in`);
+console.log(`boost-x 20261219: handed in ${data.posts.length} quote-posts`);
