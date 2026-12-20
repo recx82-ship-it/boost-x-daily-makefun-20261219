@@ -1,5 +1,5 @@
 // Boost-X daily entry 2026-12-19, play code makefun-table-barge-pencil.
-// Validates POSTS.json (1-4 X post URLs) and copies it to output.
+// Validates POSTS.json (1-4 X post URLs from @rexibeh8) and copies it to output.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 const botDir = process.env.MAKEFUN_BOT_DIR ?? ".";
